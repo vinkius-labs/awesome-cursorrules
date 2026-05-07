@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/vinkius-labs-awesome-cursorrules-badge.png)](https://mseep.ai/app/vinkius-labs-awesome-cursorrules)
+
 # Awesome Cursor Rules
 
 A curated collection of `.cursorrules` files for popular frameworks and languages — with optional MCP server integrations for enhanced AI capabilities.
